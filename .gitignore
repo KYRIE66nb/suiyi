@@ -1,0 +1,12 @@
+.build/
+.swiftpm/
+.DS_Store
+dist/
+
+# 内部工作记录和宣传素材，不公开
+HANDOFF.md
+Promo/
+Docs/Plan.md
+Docs/Verification.md
+Docs/*.png
+!Docs/Preview.png

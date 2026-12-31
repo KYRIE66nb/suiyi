@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>zh-Hans</string>
+    <key>CFBundleDisplayName</key><string>随译</string>
+    <key>CFBundleName</key><string>随译</string>
+    <key>CFBundleExecutable</key><string>SuiYi</string>
+    <key>CFBundleIdentifier</key><string>local.suiyi.desktop</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.1.0</string>
+    <key>CFBundleVersion</key><string>5</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSAppTransportSecurity</key>
+    <dict><key>NSAllowsLocalNetworking</key><true/></dict>
+    <key>NSAccessibilityUsageDescription</key><string>读取你选择的 Codex 或 Claude 对话窗口并在本机检查输入框。你点击填入时才写入英文。</string>
+    <key>NSScreenCaptureUsageDescription</key><string>识别你框选的区域，或你开启窗口内双语的 Codex 和 Claude 窗口。图像只在本机内存中处理。</string>
+    <key>NSHumanReadableCopyright</key><string>随译 · 桌面英语助手</string>
+</dict>
+</plist>
